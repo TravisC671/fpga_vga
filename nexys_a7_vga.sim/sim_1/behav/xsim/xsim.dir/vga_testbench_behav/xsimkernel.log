@@ -1,0 +1,4 @@
+Running: xsim.dir/vga_testbench_behav/xsimk.exe -simmode gui -wdb vga_testbench_behav.wdb -simrunnum 0 -socket 56670
+Design successfully loaded
+Design Loading Memory Usage: 11664 KB (Peak: 11664 KB)
+Design Loading CPU Usage: 31 ms

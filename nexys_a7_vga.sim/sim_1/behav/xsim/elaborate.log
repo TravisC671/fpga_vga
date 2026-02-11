@@ -1,0 +1,30 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot vga_testbench_behav xil_defaultlib.vga_testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package unisim.vcomponents
+Compiling package vl.vl_types
+Compiling module xil_defaultlib.glbl
+Compiling module unisims_ver.IBUF
+Compiling module unisims_ver.MMCME2_ADV(CLKFBOUT_MULT_F=9.125...
+Compiling module unisims_ver.BUFG
+Compiling module xil_defaultlib.vga_test_clk_wiz_0_clk_wiz
+Compiling module xil_defaultlib.vga_test_clk_wiz_0
+Compiling architecture behavioral of entity xil_defaultlib.generic_counter [\generic_counter(n=16)\]
+Compiling architecture behavioral of entity xil_defaultlib.vga [vga_default]
+Compiling architecture vga_test_vga_0_0_arch of entity xil_defaultlib.vga_test_vga_0_0 [vga_test_vga_0_0_default]
+Compiling architecture structure of entity xil_defaultlib.vga_test [vga_test_default]
+Compiling architecture structure of entity xil_defaultlib.vga_test_wrapper [vga_test_wrapper_default]
+Compiling architecture behavioral of entity xil_defaultlib.vga_testbench
+Built simulation snapshot vga_testbench_behav

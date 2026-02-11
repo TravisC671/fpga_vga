@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "../../../../nexys_a7_vga.gen/sources_1/bd/vga_test/ipshared/a9be" \
+"../../../../nexys_a7_vga.ip_user_files/bd/vga_test/ip/vga_test_clk_wiz_0/vga_test_clk_wiz_0_clk_wiz.v" \
+"../../../../nexys_a7_vga.ip_user_files/bd/vga_test/ip/vga_test_clk_wiz_0/vga_test_clk_wiz_0.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
